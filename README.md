@@ -42,15 +42,10 @@
 
 Specializing in **TypeScript** & **Rust** with working knowledge of **Go**. I like designing and shiping complete systems end-to-end — from browser agents that control real Chromium instances via CDP, to serverless AI orchestrators and multi-tenant SaaS platforms with live payment infrastructure.
 
-
-> 🚀 [**MultiTenant SaaS**](https://multiitenant.online): B2B2C platform, 100+ API routes, 33 tables, tenant subdomains, GST invoicing with atomic payment allocation, AES-256-GCM PII, RAG advisor.
-
 ---
 
 <h2 align="center">📊 GitHub Stats</h2>
 
-<p align="center">
-  <img height="150" src="https://github-stats-extended.vercel.app/api?username=kaiizer777&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=7C3AED&icon_color=7C3AED&text_color=c9d1d9&rank_icon=github&card_width=380&cache_seconds=1800" alt="GitHub stats" />
   <img height="150" src="https://github-readme-streak-stats-eight.vercel.app?user=kaiizer777&theme=tokyonight&hide_border=true&background=0d1117&ring=7C3AED&fire=FF6B6B&currStreakLabel=7C3AED&card_width=350&cache_seconds=1800" alt="GitHub streak" />
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaiizer777&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=7C3AED&langs_count=8&hide_border=true&card_width=340" alt="Top languages" />
 </p>
