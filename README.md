@@ -47,8 +47,8 @@ Specializing in **TypeScript** & **Rust** with working knowledge of **Go**. I li
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-streak-stats-eight.vercel.app?user=kaiizer777&theme=tokyonight&hide_border=true&background=0d1117&ring=7C3AED&fire=FF6B6B&currStreakLabel=7C3AED&card_width=350&cache_seconds=1800" alt="GitHub streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaiizer777&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=7C3AED&langs_count=8&hide_border=true&card_width=340" alt="Top languages" />
+  <img height="195" src="https://github-readme-streak-stats-eight.vercel.app?user=kaiizer777&theme=tokyonight&hide_border=true&background=0d1117&ring=7C3AED&fire=FF6B6B&currStreakLabel=7C3AED&card_width=430&cache_seconds=1800" alt="GitHub streak" />
+  <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaiizer777&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=7C3AED&langs_count=8&hide_border=true&card_width=370" alt="Top languages" />
 </p>
 
 ---
