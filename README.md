@@ -1,14 +1,14 @@
-<p align="center"><b>Languages</b></p>
+<p align="center"><b>OS & Languages</b></p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,rust&theme=dark&perline=4" />
+    <img src="https://skillicons.dev/icons?i=arch,linux,ts,rust&theme=dark&perline=4" />
   </a>
 </p>
 
-<p align="center"><b>Frontend & Backend</b></p>
+<p align="center"><b>Stack</b></p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs&theme=dark&perline=5" />
+    <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,actix,wasm&theme=dark&perline=9" />
   </a>
 </p>
 
@@ -25,9 +25,6 @@
    <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fkaiizer777">
     <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fkaiizer777&label=Profile%20Views&countColor=%237C3AED&style=for-the-badge" alt="Profile views"/>
   </a>
-    &nbsp;
- 
-  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux"/>
   &nbsp;
   <a href="https://portfolio-sufiyan.pages.dev">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" alt="Portfolio"/>
