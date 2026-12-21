@@ -22,17 +22,20 @@
 ---
 
 <p align="center">
-  <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fkaiizer777">
+   <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fkaiizer777">
     <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fkaiizer777&label=Profile%20Views&countColor=%237C3AED&style=for-the-badge" alt="Profile views"/>
   </a>
+    &nbsp;
+ 
+  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux"/>
   &nbsp;
   <a href="https://portfolio-sufiyan.pages.dev">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" alt="Portfolio"/>
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/Open%20to%20Work-00E676?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Work"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux"/>
+  
+  
 </p>
 
 ---
