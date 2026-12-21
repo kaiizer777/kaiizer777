@@ -40,7 +40,7 @@
 
 ## 🧠 About Me
 
-Specializing in **TypeScript** & **Rust** with working knowledge of **Go**. I like designing and shiping complete systems end-to-end — from browser agents that control real Chromium instances via CDP, to serverless AI orchestrators and multi-tenant SaaS platforms with live payment infrastructure.
+Specializing in **TypeScript** & **Rust** with working knowledge of **Go**. I like designing and shipping complete systems end-to-end — from browser agents that control real Chromium instances via CDP, to serverless AI orchestrators and multi-tenant SaaS platforms with live payment infrastructure.
 
 ---
 
