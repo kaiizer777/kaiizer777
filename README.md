@@ -8,7 +8,7 @@
 <p align="center"><b>Stack</b></p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,actix,wasm&theme=dark&perline=9" />
+    <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,actix,wasm&theme=dark&perline=9" />
   </a>
 </p>
 
