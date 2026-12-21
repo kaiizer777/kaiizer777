@@ -52,6 +52,21 @@ Specializing in **TypeScript** & **Rust** with working knowledge of **Go**. I li
   <img width="49%" src="https://github-readme-streak-stats-eight.vercel.app?user=kaiizer777&theme=tokyonight&hide_border=true&background=0d1117&ring=7C3AED&fire=FF6B6B&currStreakLabel=7C3AED&cache_seconds=1800" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaiizer777&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=7C3AED&langs_count=8&hide_border=true" alt="Top languages" />
+</p>
+
+
+---
+
+<h2 align="center">💻 OS</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux" />
+</p>
+
+<p align="center">Daily driver: Arch Linux.</p>
+
 
 ---
 
